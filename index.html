@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: monospace;
+      background: #fff;
+      padding: 1rem;
+    }
+
+    .page {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .box {
+      border: 1px solid #888;
+      border-radius: 6px;
+      padding: 0.75rem;
+      text-align: center;
+    }
+
+    .label {
+      display: inline-block;
+      background: #f0f0f0;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    .middle {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .main {
+      flex: 1;
+      background: #f3f8f4;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .section {
+      background: #e6f0e9;
+      border-color: #6f9a7c;
+    }
+
+    .article {
+      background: #d7e7db;
+      border-color: #6f9a7c;
+      margin-top: 0.75rem;
+    }
+
+    .aside {
+      width: 220px;
+      background: #faf3ec;
+      border-color: #c9a27e;
+    }
+
+    .header { background: #eef0f6; }
+    .nav { background: #dfe3ec; margin-top: 0.75rem; }
+    .footer { background: #eef0f6; }
+
+    @media (max-width: 600px) {
+      .middle {
+        flex-direction: column;
+      }
+      .aside {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="box header">
+      <span class="label">header</span>
+      <nav class="box nav">
+        <span class="label">nav</span>
+      </nav>
+    </header>
+
+    <div class="middle">
+
+      <main class="box main">
+        <span class="label">main</span>
+
+        <section class="box section">
+          <span class="label">section</span>
+          <article class="box article">
+            <span class="label">article</span>
+          </article>
+        </section>
+
+        <section class="box section">
+          <span class="label">section</span>
+          <article class="box article">
+            <span class="label">article</span>
+          </article>
+        </section>
+      </main>
+
+      <aside class="box aside">
+        <span class="label">aside</span>
+      </aside>
+
+    </div>
+
+    <footer class="box footer">
+      <span class="label">footer</span>
+    </footer>
+
+  </div>
+
+</body>
+</html>
